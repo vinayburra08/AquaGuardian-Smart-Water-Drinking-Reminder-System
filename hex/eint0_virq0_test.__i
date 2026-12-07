@@ -1,1 +1,0 @@
--c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I "C:\KeilARM\ARM\INC" -I "C:\KeilARM\ARM\INC\Philips" -o ".\hex\eint0_virq0_test.o" --omf_browse ".\hex\eint0_virq0_test.crf" --depend ".\hex\eint0_virq0_test.d" "eint0_virq0_test.c"

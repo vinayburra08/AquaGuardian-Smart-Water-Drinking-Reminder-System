@@ -76,12 +76,3 @@ The source code is organized into modules:
 - Keypad-based user interface
 - Embedded C project development
 
-## Author
-
-**B. Vinay**
-
-B.Tech – Electrical and Electronics Engineering
-
-## License
-
-This project is intended for educational and learning purposes.

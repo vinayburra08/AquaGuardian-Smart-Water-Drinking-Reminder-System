@@ -35,11 +35,6 @@ The project is developed using the **LPC2148/LPC21xx microcontroller family** an
 - Keil µVision IDE
 - LPC21xx device support
 - Flash programming utility compatible with the target board
-
-<<<<<<< HEAD
-=======
-
->>>>>>> master
 ## Project Working
 
 1. The microcontroller initializes the LCD, keypad, RTC, and interrupt.

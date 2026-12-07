@@ -1,0 +1,17 @@
+.\hex\display.o: display.c
+.\hex\display.o: header.h
+.\hex\display.o: C:\KeilARM\ARM\INC\Philips\lpc21xx.h
+.\hex\display.o: delay.h
+.\hex\display.o: define.h
+.\hex\display.o: C:\KeilARM\ARM\RV31\INC\string.h
+.\hex\display.o: rtc_main.h
+.\hex\display.o: types.h
+.\hex\display.o: KPM.h
+.\hex\display.o: types.h
+.\hex\display.o: lcd_defines.h
+.\hex\display.o: lcd.h
+.\hex\display.o: types.h
+.\hex\display.o: interrupt.h
+.\hex\display.o: display.h
+.\hex\display.o: reminder.h
+.\hex\display.o: middlecheck.h

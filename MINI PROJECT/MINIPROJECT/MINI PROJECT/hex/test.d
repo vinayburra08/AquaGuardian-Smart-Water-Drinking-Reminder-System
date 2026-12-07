@@ -1,0 +1,11 @@
+.\hex\test.o: ..\assign1\LCD\test.c
+.\hex\test.o: C:\KeilARM\ARM\INC\Philips\LPC21xx.h
+.\hex\test.o: ..\assign1\LCD\lcdtry.h
+.\hex\test.o: ..\assign1\LCD\types.h
+.\hex\test.o: ..\assign1\LCD\define.h
+.\hex\test.o: ..\assign1\LCD\delay.h
+.\hex\test.o: ..\assign1\LCD\lcd_defines.h
+.\hex\test.o: ..\assign1\LCD\delay.h
+.\hex\test.o: ..\assign1\LCD\lcd_defines.h
+.\hex\test.o: ..\assign1\LCD\types.h
+.\hex\test.o: ..\assign1\LCD\define.h

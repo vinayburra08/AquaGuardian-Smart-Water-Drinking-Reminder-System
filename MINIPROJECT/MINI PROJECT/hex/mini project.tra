@@ -1,0 +1,28 @@
+*** Creating Trace Output File '.\hex\mini project.tra' Ok.
+### Preparing for ADS-LD.
+### Creating ADS-LD Command Line
+### List of Objects: adding '".\hex\startup.o"'
+### List of Objects: adding '".\hex\lcd.o"'
+### List of Objects: adding '".\hex\kpm.o"'
+### List of Objects: adding '".\hex\delay.o"'
+### List of Objects: adding '".\hex\rtc_main.o"'
+### List of Objects: adding '".\hex\reminder.o"'
+### List of Objects: adding '".\hex\interrupt.o"'
+### List of Objects: adding '".\hex\display.o"'
+### List of Objects: adding '".\hex\middlecheck.o"'
+### List of Objects: adding '".\hex\main.o"'
+### ADS-LD Command completed:
+--cpu ARM7TDMI ".\hex\startup.o" ".\hex\lcd.o" ".\hex\kpm.o" ".\hex\delay.o" ".\hex\rtc_main.o" ".\hex\reminder.o" ".\hex\interrupt.o" ".\hex\display.o" ".\hex\middlecheck.o" ".\hex\main.o" --strict --scatter ".\hex\mini project.sct" 
+--autoat --summary_stderr --info summarysizes --map --xref --callgraph --symbols 
+--info sizes --info totals --info unused --info veneers 
+ --list ".\mini project.map" -o ".\hex\mini project.axf"### Preparing Environment (PrepEnvAds)
+### ADS-LD Output File: '.\hex\mini project.axf'
+### ADS-LD Command File: '.\hex\mini project.lnp'
+### Checking for dirty Components...
+### Creating CmdFile '.\hex\mini project.lnp', Handle=0x0000022C
+### Writing '.lnp' file
+### ADS-LD Command file '.\hex\mini project.lnp' is ready.
+### ADS-LD: About to start ADS-LD Thread.
+### ADS-LD: executed with 0 errors
+### Updating obj list
+### LDADS_file() completed.

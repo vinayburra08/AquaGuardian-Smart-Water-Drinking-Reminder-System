@@ -36,6 +36,10 @@ The project is developed using the **LPC2148/LPC21xx microcontroller family** an
 - LPC21xx device support
 - Flash programming utility compatible with the target board
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> master
 ## Project Working
 
 1. The microcontroller initializes the LCD, keypad, RTC, and interrupt.
@@ -76,3 +80,9 @@ The source code is organized into modules:
 - Keypad-based user interface
 - Embedded C project development
 
+<<<<<<< HEAD
+=======
+## License
+
+This project is intended for educational and learning purposes.
+>>>>>>> master

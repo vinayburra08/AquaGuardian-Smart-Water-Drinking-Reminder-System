@@ -74,5 +74,3 @@ The source code is organized into modules:
 - Interrupt handling
 - Keypad-based user interface
 - Embedded C project development
-
-

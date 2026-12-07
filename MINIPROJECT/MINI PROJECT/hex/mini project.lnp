@@ -1,0 +1,4 @@
+--cpu ARM7TDMI ".\hex\startup.o" ".\hex\lcd.o" ".\hex\kpm.o" ".\hex\delay.o" ".\hex\rtc_main.o" ".\hex\reminder.o" ".\hex\interrupt.o" ".\hex\display.o" ".\hex\middlecheck.o" ".\hex\main.o" --strict --scatter ".\hex\mini project.sct" 
+--autoat --summary_stderr --info summarysizes --map --xref --callgraph --symbols 
+--info sizes --info totals --info unused --info veneers 
+ --list ".\mini project.map" -o ".\hex\mini project.axf"

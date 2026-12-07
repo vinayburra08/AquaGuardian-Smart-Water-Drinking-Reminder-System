@@ -80,9 +80,4 @@ The source code is organized into modules:
 - Keypad-based user interface
 - Embedded C project development
 
-<<<<<<< HEAD
-=======
-## License
 
-This project is intended for educational and learning purposes.
->>>>>>> master
